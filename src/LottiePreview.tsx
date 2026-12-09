@@ -3,7 +3,7 @@ import { SpinnerIcon, WarningOutlineIcon } from '@sanity/icons';
 import { Box, Card, Flex, Stack, Text, useTheme } from '@sanity/ui';
 import { type JSX, useEffect, useRef, useState } from 'react';
 import { useClient } from 'sanity';
-import styled from 'styled-components';
+import { styled } from 'styled-components';
 
 const PlayerContainer = styled.div`
   position: relative;

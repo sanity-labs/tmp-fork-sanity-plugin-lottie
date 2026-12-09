@@ -4,15 +4,11 @@
 .prettierrc.json
 package.config.ts
 tsconfig.*.json
-v2-incompatible.js
 
 # Lock files
 pnpm-lock.yaml
 package-lock.json
 yarn.lock
-
-# Sanity studio files
-sanity.json
 
 # Documentation assets (optional since files field already excludes)
 *.gif
